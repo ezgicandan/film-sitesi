@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Electrolize&display=swap');
+/*! temel css baslangici*/
+*{
+    margin: 0;
+}
+body{
+    background-color: #000000;
+    height: 182vh;
+    font-family: "Electrolize", sans-serif;
+}
+.navbar {
+    background-color: rgb(4, 40, 4);
+    height: 70px;
+    color: rgb(181, 248, 145);
+    position:sticky;
+    top: 0;
+    z-index: 1000;
+}
+.navbar a,.navbar a:visited {
+  text-decoration: none;
+  color: inherit;
+}
+.navbar-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    padding: 0 50px;
+}
+.logo {
+    font-size: 50px;
+    color: rgb(181, 248, 145);
+}
+.menu-list{
+    display: flex;
+
+    list-style: none;
+    column-gap: 132px;
+}
+.menu-list-item{
+    cursor: pointer;
+}
+.menu-list-item:hover{
+    font-weight: bold;
+}
+.detay-container {
+    max-width: 800px;
+    margin: 70px auto;
+    padding: 0 24px;
+    color: #e5e5e5;
+    font-family: sans-serif;
+}
+
+.film-baslik {
+    font-size: 36px;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.film-altbilgi {
+    font-size: 14px;
+    color: #9e9e9e;
+    margin-bottom: 36px;
+}
+
+.detay-bolum {
+    margin-bottom: 36px;
+}
+
+.detay-bolum h2 {
+    font-size: 20px;
+    color: #76b87b;
+    margin-bottom: 14px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #262626;
+}
+
+.film-ozet {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #cccccc;
+}
+
+.oyuncu-listesi {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 12px 24px;
+}
+
+.oyuncu-listesi li {
+    font-size: 15px;
+    color: #bbbbbb;
+}
+
+.oyuncu-listesi strong {
+    color: #ffffff;
+}
