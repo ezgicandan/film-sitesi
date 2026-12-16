@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=Electrolize&display=swap');
-/*! temel css baslangici*/
 *{
     margin: 0;
 }
@@ -10,8 +9,6 @@ body{
     height: 182vh;
     font-family: "Electrolize", sans-serif;
 }
-/*! temel css bitisi */
-/*! navbar baslangici */
 .navbar {
     background-color: rgb(4, 40, 4);
     height: 70px;
@@ -58,8 +55,6 @@ body{
     object-fit: cover;
     border-radius: 50%;
 }
-/*! navbar bitisi */
-/*! sidebar baslangici */
 .sidebar{
     position: fixed;
     top: 0;
